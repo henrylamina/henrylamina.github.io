@@ -1,9 +1,9 @@
 {
-  "name": "Elias Vent",
-  "role": "Product & Motion Designer",
-  "tagline": "Interfaces that move — and move people. A decade turning complex products into simple, living experiences.",
-  "email": "hello@example.com",
-  "phone": { "label": "+1 (202) 555-0142", "href": "tel:+12025550142" },
+  "name": "Henry Lamiña",
+  "role": "Artista multimedia | Investigador",
+  "tagline": "Explorando las fisuras que se producen entre el cuerpo que habita el entorno, la mirada que lo traduce en imagen y la tecnología que media nuestra vida.",
+  "email": "henrylamina92@gmail.com",
+  "phone": { "label": "+34 722638326", "href": "" },
   "year": "2026",
   "nav": [
     { "label": "Home", "href": "/" },
