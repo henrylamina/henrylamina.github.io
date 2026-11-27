@@ -1,33 +1,33 @@
 {
   "name": "Henry Lamiña",
   "role": "Artista multimedia | Investigador",
-  
+  "tagline": "",
   "email": "henrylamina92@gmail.com",
   "phone": { "label": "+34 722638326", "href": "" },
   "year": "2026",
   "nav": [
-    { "label": "Home", "href": "/" },
-    { "label": "About", "href": "/#about-alt" },
-    { "label": "Contact me", "href": "/#contact" }
+    { "label": "Inicio", "href": "/" },
+    { "label": "Sobre mí", "href": "/#about-alt" },
+    { "label": "Contacto", "href": "/#contact" }
   ],
   "footerNav": [
-    { "label": "Works", "href": "/#work" },
-    { "label": "About", "href": "/#about-alt" },
-    { "label": "Contact me", "href": "/#contact" }
+    { "label": "Proyectos", "href": "/#work" },
+    { "label": "Acerca", "href": "/#about-alt" },
+    { "label": "Contacto", "href": "/#contact" }
   ],
   "socials": [
-    { "label": "LinkedIn", "href": "https://www.linkedin.com" },
-    { "label": "Twitter (X)", "href": "https://x.com" },
-    { "label": "Threads", "href": "https://www.threads.com" }
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/henry-lamina/" },
+    { "label": "Instagram", "href": "https://www.instagram.com/henry_lamina/" }
+    
   ],
   "about": {
-    "statement": "I shape the product where design, motion, and code meet, bringing it to life with essential animation",
-    "bio": "I’m Elias, a freelance Product & Motion Designer in Berlin, working remotely. For a decade, I’ve simplified complex products for startups and global brands. Before going independent, I led design at two startups.",
-    "contactLead": "For enquiries or collaborations just reach out to",
-    "contactTail": "and let’s start talking."
+    "statement": "Exploro las fisuras que se producen entre el cuerpo que habita el entorno, la mirada que lo traduce en imagen y la tecnología que media nuestras vidas.",
+    "bio": "Artista e investigador ecuatoriano radicado en España. Su trabajo explora las fisuras que se producen entre el cuerpo que habita el entorno, la mirada que lo traduce en imagen y la tecnología que media estos procesos. Desde esa tensión, sus piezas reflexionan sobre la realidad híbrida que habitamos, donde lo natural, lo digital y lo simbólico se superponen. Su práctica artística se mueve en un territorio híbrido que piensa la tecnología como una interfaz humana activa y en relación con todo lo que lo rodea.",
+    "contactLead": "Para colaboraciones o preguntas ponte en contacto conmigo",
+    "contactTail": "."
   },
   "awards": [
-    { "project": "PACE", "award": "SITE OF THE DAY", "year": "2025", "cover": "/assets/award-pace.webp", "alt": "Interface of mobile app" },
+    { "project": "Rendering oasis", "award": "Int3raccion3s", "year": "2025", "cover": "/assets/award-pace.webp", "alt": "Interface of mobile app" },
     { "project": "FAUNA", "award": "DEVELOPER AWARD", "year": "2023", "cover": "/assets/award-fauna.webp", "alt": "Demonstration of the logo on the can" },
     { "project": "LUMEN", "award": "SITE OF THE DAY", "year": "2024", "cover": "/assets/award-lumen.webp", "alt": "Laptop screen with dashboard" },
     { "project": "NOVA", "award": "FWA OF THE DAY", "year": "2022", "cover": "/assets/award-nova.webp", "alt": "Phone with a dashboard" },
