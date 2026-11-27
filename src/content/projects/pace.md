@@ -12,5 +12,5 @@ coverAlt: "Pace project cover"
 showcase: /assets/project-pace-showcase.webp
 showcaseAlt: "Pace interface showcase"
 heroImage: /assets/hero-pace.webp
-heroAlt: "Running man"
+heroAlt: "Registro"
 ---
