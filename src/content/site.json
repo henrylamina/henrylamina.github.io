@@ -23,8 +23,7 @@
   "about": {
     "statement": "Exploro las fisuras que se producen entre el cuerpo que habita el entorno, la mirada que lo traduce en imagen y la tecnología que media nuestras vidas.",
     "bio": "Artista e investigador ecuatoriano radicado en España. Su trabajo explora las fisuras que se producen entre el cuerpo que habita el entorno, la mirada que lo traduce en imagen y la tecnología que media estos procesos. Desde esa tensión, sus piezas reflexionan sobre la realidad híbrida que habitamos, donde lo natural, lo digital y lo simbólico se superponen. Su práctica artística se mueve en un territorio híbrido que piensa la tecnología como una interfaz humana activa y en relación con todo lo que lo rodea.",
-    "contactLead": "Para colaboraciones o preguntas ponte en contacto conmigo",
-    "contactTail": "."
+    "contactTail": ""
   },
   "awards": [
     { "project": "Rendering oasis", "award": "Int3raccion3s", "year": "2025", "cover": "/assets/award-pace.webp", "alt": "Interface of mobile app" },
